@@ -1,0 +1,4952 @@
+{
+  "train": [
+    {
+      "id": "r-53ff047fb9fa",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-53ff047fb9fa"
+        }
+      }
+    },
+    {
+      "id": "r-196e96ab09dd",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-196e96ab09dd"
+        }
+      }
+    },
+    {
+      "id": "r-4a1d7242ecfb",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-4a1d7242ecfb"
+        }
+      }
+    },
+    {
+      "id": "r-788bfeac51c5",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-788bfeac51c5"
+        }
+      }
+    },
+    {
+      "id": "r-6385004cebdd",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-6385004cebdd"
+        }
+      }
+    },
+    {
+      "id": "r-438b38cd90cf",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-438b38cd90cf"
+        }
+      }
+    },
+    {
+      "id": "r-fd68414fefd4",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-fd68414fefd4"
+        }
+      }
+    },
+    {
+      "id": "r-5a50626f0987",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-5a50626f0987"
+        }
+      }
+    },
+    {
+      "id": "r-b75c32cb8f7a",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-b75c32cb8f7a"
+        }
+      }
+    },
+    {
+      "id": "r-383fe01baea3",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-383fe01baea3"
+        }
+      }
+    },
+    {
+      "id": "r-c8bc01788f91",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-c8bc01788f91"
+        }
+      }
+    },
+    {
+      "id": "r-11a8ab8fa140",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-11a8ab8fa140"
+        }
+      }
+    },
+    {
+      "id": "r-53348d2bf10f",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-53348d2bf10f"
+        }
+      }
+    },
+    {
+      "id": "r-a2ca607ced83",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-a2ca607ced83"
+        }
+      }
+    },
+    {
+      "id": "r-1f91374bc65a",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-1f91374bc65a"
+        }
+      }
+    },
+    {
+      "id": "r-b26b8f13b12a",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-b26b8f13b12a"
+        }
+      }
+    },
+    {
+      "id": "r-1799cea1f6fa",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-1799cea1f6fa"
+        }
+      }
+    },
+    {
+      "id": "r-341a6d7aed44",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-341a6d7aed44"
+        }
+      }
+    },
+    {
+      "id": "r-328aa5c565e9",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-328aa5c565e9"
+        }
+      }
+    },
+    {
+      "id": "r-794c80065d73",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-794c80065d73"
+        }
+      }
+    },
+    {
+      "id": "r-a13c95267aef",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-a13c95267aef"
+        }
+      }
+    },
+    {
+      "id": "r-99acc69ad2b8",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-99acc69ad2b8"
+        }
+      }
+    },
+    {
+      "id": "r-fd83088afd24",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-fd83088afd24"
+        }
+      }
+    },
+    {
+      "id": "r-fca3e0580d3f",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-fca3e0580d3f"
+        }
+      }
+    },
+    {
+      "id": "r-49eaa162b832",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-49eaa162b832"
+        }
+      }
+    },
+    {
+      "id": "r-dd406a5e315d",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-dd406a5e315d"
+        }
+      }
+    },
+    {
+      "id": "r-ea02b166c97d",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-ea02b166c97d"
+        }
+      }
+    },
+    {
+      "id": "r-810dd03da9ff",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-810dd03da9ff"
+        }
+      }
+    },
+    {
+      "id": "r-0fb56ebb4364",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-0fb56ebb4364"
+        }
+      }
+    },
+    {
+      "id": "r-08873b0ead4d",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-08873b0ead4d"
+        }
+      }
+    },
+    {
+      "id": "r-047a6578e27e",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-047a6578e27e"
+        }
+      }
+    },
+    {
+      "id": "r-5bf753fc7c0a",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-5bf753fc7c0a"
+        }
+      }
+    },
+    {
+      "id": "r-e3026cac7d51",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-e3026cac7d51"
+        }
+      }
+    },
+    {
+      "id": "r-132b7d987019",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-132b7d987019"
+        }
+      }
+    },
+    {
+      "id": "r-24b58e832b4d",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-24b58e832b4d"
+        }
+      }
+    },
+    {
+      "id": "r-9ad350e92bae",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-9ad350e92bae"
+        }
+      }
+    },
+    {
+      "id": "r-aedba562aa68",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-aedba562aa68"
+        }
+      }
+    },
+    {
+      "id": "r-9b899bf9f228",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-9b899bf9f228"
+        }
+      }
+    },
+    {
+      "id": "r-5ce80603d6de",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-5ce80603d6de"
+        }
+      }
+    },
+    {
+      "id": "r-70d93bdbd532",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-70d93bdbd532"
+        }
+      }
+    },
+    {
+      "id": "r-abf5b1944c91",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-abf5b1944c91"
+        }
+      }
+    },
+    {
+      "id": "r-04b21ef76d69",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-04b21ef76d69"
+        }
+      }
+    },
+    {
+      "id": "r-fd223004799d",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-fd223004799d"
+        }
+      }
+    },
+    {
+      "id": "r-2d7a1d36db93",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-2d7a1d36db93"
+        }
+      }
+    },
+    {
+      "id": "r-7633272f6f00",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-7633272f6f00"
+        }
+      }
+    },
+    {
+      "id": "r-3e3beda3c36b",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-3e3beda3c36b"
+        }
+      }
+    },
+    {
+      "id": "r-43bf81eae841",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-43bf81eae841"
+        }
+      }
+    },
+    {
+      "id": "r-8c8a7fe400b5",
+      "family": "all_checks",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-8c8a7fe400b5"
+        }
+      }
+    },
+    {
+      "id": "r-9b0798a699e8",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-9b0798a699e8"
+        }
+      }
+    },
+    {
+      "id": "r-51eb8f1db283",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-51eb8f1db283"
+        }
+      }
+    },
+    {
+      "id": "r-e2ba329eae4c",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-e2ba329eae4c"
+        }
+      }
+    },
+    {
+      "id": "r-a6d3941d90fb",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-a6d3941d90fb"
+        }
+      }
+    },
+    {
+      "id": "r-53120d8fe867",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-53120d8fe867"
+        }
+      }
+    },
+    {
+      "id": "r-22f7ebb8cc2d",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-22f7ebb8cc2d"
+        }
+      }
+    },
+    {
+      "id": "r-ce3f336e48a5",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ce3f336e48a5"
+        }
+      }
+    },
+    {
+      "id": "r-587987da6c2e",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-587987da6c2e"
+        }
+      }
+    },
+    {
+      "id": "r-608c19e13426",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-608c19e13426"
+        }
+      }
+    },
+    {
+      "id": "r-787547514e55",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-787547514e55"
+        }
+      }
+    },
+    {
+      "id": "r-cdb1bafc65f5",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-cdb1bafc65f5"
+        }
+      }
+    },
+    {
+      "id": "r-0317baefcb2e",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-0317baefcb2e"
+        }
+      }
+    },
+    {
+      "id": "r-da97fc690947",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-da97fc690947"
+        }
+      }
+    },
+    {
+      "id": "r-2caac4ee8462",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-2caac4ee8462"
+        }
+      }
+    },
+    {
+      "id": "r-36cbe551be41",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-36cbe551be41"
+        }
+      }
+    },
+    {
+      "id": "r-211e891d1757",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-211e891d1757"
+        }
+      }
+    },
+    {
+      "id": "r-f7a0b5a3e4e0",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-f7a0b5a3e4e0"
+        }
+      }
+    },
+    {
+      "id": "r-4b5e04912eca",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-4b5e04912eca"
+        }
+      }
+    },
+    {
+      "id": "r-e6bd2c50d9e3",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-e6bd2c50d9e3"
+        }
+      }
+    },
+    {
+      "id": "r-fff043f06644",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-fff043f06644"
+        }
+      }
+    },
+    {
+      "id": "r-d3db801cce90",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-d3db801cce90"
+        }
+      }
+    },
+    {
+      "id": "r-0051d38b7f29",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-0051d38b7f29"
+        }
+      }
+    },
+    {
+      "id": "r-a4f610e79698",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-a4f610e79698"
+        }
+      }
+    },
+    {
+      "id": "r-164cacc3e5f2",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-164cacc3e5f2"
+        }
+      }
+    },
+    {
+      "id": "r-b58dbee75ac6",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-b58dbee75ac6"
+        }
+      }
+    },
+    {
+      "id": "r-2367b61845d1",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-2367b61845d1"
+        }
+      }
+    },
+    {
+      "id": "r-789940ea35b1",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-789940ea35b1"
+        }
+      }
+    },
+    {
+      "id": "r-4e5e966e42fa",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-4e5e966e42fa"
+        }
+      }
+    },
+    {
+      "id": "r-4b73315d51bb",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-4b73315d51bb"
+        }
+      }
+    },
+    {
+      "id": "r-40abae81f5df",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-40abae81f5df"
+        }
+      }
+    },
+    {
+      "id": "r-a8fb9902e83f",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-a8fb9902e83f"
+        }
+      }
+    },
+    {
+      "id": "r-97ed42d39429",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-97ed42d39429"
+        }
+      }
+    },
+    {
+      "id": "r-b6df47fad673",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-b6df47fad673"
+        }
+      }
+    },
+    {
+      "id": "r-2aa0150b64be",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-2aa0150b64be"
+        }
+      }
+    },
+    {
+      "id": "r-0c39d39ddfd8",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-0c39d39ddfd8"
+        }
+      }
+    },
+    {
+      "id": "r-5ea9c6c6e9ed",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-5ea9c6c6e9ed"
+        }
+      }
+    },
+    {
+      "id": "r-0395acf73ab1",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-0395acf73ab1"
+        }
+      }
+    },
+    {
+      "id": "r-e2eb8319680d",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-e2eb8319680d"
+        }
+      }
+    },
+    {
+      "id": "r-391bddbe9081",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-391bddbe9081"
+        }
+      }
+    },
+    {
+      "id": "r-ba2fd9e74f7c",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ba2fd9e74f7c"
+        }
+      }
+    },
+    {
+      "id": "r-a2cfd074391e",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-a2cfd074391e"
+        }
+      }
+    },
+    {
+      "id": "r-b645a86a60d4",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-b645a86a60d4"
+        }
+      }
+    },
+    {
+      "id": "r-a328b62d1236",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-a328b62d1236"
+        }
+      }
+    },
+    {
+      "id": "r-159ec7b2770a",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-159ec7b2770a"
+        }
+      }
+    },
+    {
+      "id": "r-5ab43dfbc367",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-5ab43dfbc367"
+        }
+      }
+    },
+    {
+      "id": "r-67daac9bcf50",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-67daac9bcf50"
+        }
+      }
+    },
+    {
+      "id": "r-3bce4f1cce0f",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-3bce4f1cce0f"
+        }
+      }
+    },
+    {
+      "id": "r-a93eab5742d8",
+      "family": "any_blocker",
+      "split": "train",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-a93eab5742d8"
+        }
+      }
+    },
+    {
+      "id": "r-fcf1753ab609",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 10,
+      "facts": {
+        "amount_1": 12,
+        "amount_2": 13
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-fcf1753ab609"
+        }
+      }
+    },
+    {
+      "id": "r-df87edb108a2",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 10,
+      "facts": {
+        "amount_1": 9,
+        "amount_2": 13
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-df87edb108a2"
+        }
+      }
+    },
+    {
+      "id": "r-1b77ef67035b",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 10,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 13
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-1b77ef67035b"
+        }
+      }
+    },
+    {
+      "id": "r-801f63db3b0d",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 17,
+      "facts": {
+        "amount_1": 20,
+        "amount_2": 21
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-801f63db3b0d"
+        }
+      }
+    },
+    {
+      "id": "r-347923f33999",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 17,
+      "facts": {
+        "amount_1": 20,
+        "amount_2": 16
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-347923f33999"
+        }
+      }
+    },
+    {
+      "id": "r-3b03bd7514d6",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 17,
+      "facts": {
+        "amount_1": 16,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-3b03bd7514d6"
+        }
+      }
+    },
+    {
+      "id": "r-8a269d016e76",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 24,
+      "facts": {
+        "amount_1": 28,
+        "amount_2": 29
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-8a269d016e76"
+        }
+      }
+    },
+    {
+      "id": "r-4265cd2f2615",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 24,
+      "facts": {
+        "amount_1": 23,
+        "amount_2": 29
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-4265cd2f2615"
+        }
+      }
+    },
+    {
+      "id": "r-74809449dd88",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 24,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 29
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-74809449dd88"
+        }
+      }
+    },
+    {
+      "id": "r-bc09f06e93cd",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 31,
+      "facts": {
+        "amount_1": 36,
+        "amount_2": 37
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-bc09f06e93cd"
+        }
+      }
+    },
+    {
+      "id": "r-f59ba8dd87d1",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 31,
+      "facts": {
+        "amount_1": 36,
+        "amount_2": 30
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-f59ba8dd87d1"
+        }
+      }
+    },
+    {
+      "id": "r-a94002cacdd4",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 31,
+      "facts": {
+        "amount_1": 30,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-a94002cacdd4"
+        }
+      }
+    },
+    {
+      "id": "r-4990795f40b5",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 38,
+      "facts": {
+        "amount_1": 40,
+        "amount_2": 41
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-4990795f40b5"
+        }
+      }
+    },
+    {
+      "id": "r-0b559f50bf2f",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 38,
+      "facts": {
+        "amount_1": 37,
+        "amount_2": 41
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-0b559f50bf2f"
+        }
+      }
+    },
+    {
+      "id": "r-3750a3a06dbc",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 38,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 41
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-3750a3a06dbc"
+        }
+      }
+    },
+    {
+      "id": "r-c5fa1b5c1a4b",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 45,
+      "facts": {
+        "amount_1": 48,
+        "amount_2": 49
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-c5fa1b5c1a4b"
+        }
+      }
+    },
+    {
+      "id": "r-2a9dde2fddfd",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 45,
+      "facts": {
+        "amount_1": 48,
+        "amount_2": 44
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-2a9dde2fddfd"
+        }
+      }
+    },
+    {
+      "id": "r-a3b78ad00174",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 45,
+      "facts": {
+        "amount_1": 44,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-a3b78ad00174"
+        }
+      }
+    },
+    {
+      "id": "r-40f1389f5775",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 52,
+      "facts": {
+        "amount_1": 56,
+        "amount_2": 57
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-40f1389f5775"
+        }
+      }
+    },
+    {
+      "id": "r-2780c49f9ec2",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 52,
+      "facts": {
+        "amount_1": 51,
+        "amount_2": 57
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-2780c49f9ec2"
+        }
+      }
+    },
+    {
+      "id": "r-bef40525c64e",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 52,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 57
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-bef40525c64e"
+        }
+      }
+    },
+    {
+      "id": "r-918724c8a06d",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 59,
+      "facts": {
+        "amount_1": 64,
+        "amount_2": 65
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-918724c8a06d"
+        }
+      }
+    },
+    {
+      "id": "r-9b87c8d0fbf0",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 59,
+      "facts": {
+        "amount_1": 64,
+        "amount_2": 58
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-9b87c8d0fbf0"
+        }
+      }
+    },
+    {
+      "id": "r-aa995d7184b2",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 59,
+      "facts": {
+        "amount_1": 58,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-aa995d7184b2"
+        }
+      }
+    },
+    {
+      "id": "r-faccd91e4cb2",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 66,
+      "facts": {
+        "amount_1": 68,
+        "amount_2": 69
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-faccd91e4cb2"
+        }
+      }
+    },
+    {
+      "id": "r-25a5021960f1",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 66,
+      "facts": {
+        "amount_1": 65,
+        "amount_2": 69
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-25a5021960f1"
+        }
+      }
+    },
+    {
+      "id": "r-313a7213305d",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 66,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 69
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-313a7213305d"
+        }
+      }
+    },
+    {
+      "id": "r-ea26d2de13d0",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 73,
+      "facts": {
+        "amount_1": 76,
+        "amount_2": 77
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ea26d2de13d0"
+        }
+      }
+    },
+    {
+      "id": "r-16bb9194fd95",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 73,
+      "facts": {
+        "amount_1": 76,
+        "amount_2": 72
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-16bb9194fd95"
+        }
+      }
+    },
+    {
+      "id": "r-86f3fc33bd46",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 73,
+      "facts": {
+        "amount_1": 72,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-86f3fc33bd46"
+        }
+      }
+    },
+    {
+      "id": "r-5bff45e61d2d",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 80,
+      "facts": {
+        "amount_1": 84,
+        "amount_2": 85
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-5bff45e61d2d"
+        }
+      }
+    },
+    {
+      "id": "r-99d6d9c8c8dd",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 80,
+      "facts": {
+        "amount_1": 79,
+        "amount_2": 85
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-99d6d9c8c8dd"
+        }
+      }
+    },
+    {
+      "id": "r-6d8b0258d9a3",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 80,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 85
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-6d8b0258d9a3"
+        }
+      }
+    },
+    {
+      "id": "r-41217a26ae02",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 87,
+      "facts": {
+        "amount_1": 92,
+        "amount_2": 93
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-41217a26ae02"
+        }
+      }
+    },
+    {
+      "id": "r-a3b9418168bb",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 87,
+      "facts": {
+        "amount_1": 92,
+        "amount_2": 86
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-a3b9418168bb"
+        }
+      }
+    },
+    {
+      "id": "r-2e6b855c0e0b",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 87,
+      "facts": {
+        "amount_1": 86,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-2e6b855c0e0b"
+        }
+      }
+    },
+    {
+      "id": "r-a7f908766f67",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 94,
+      "facts": {
+        "amount_1": 96,
+        "amount_2": 97
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-a7f908766f67"
+        }
+      }
+    },
+    {
+      "id": "r-fc8ed436ed2c",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 94,
+      "facts": {
+        "amount_1": 93,
+        "amount_2": 97
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-fc8ed436ed2c"
+        }
+      }
+    },
+    {
+      "id": "r-b1081afb6cb9",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 94,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 97
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-b1081afb6cb9"
+        }
+      }
+    },
+    {
+      "id": "r-9c2e3c298149",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 101,
+      "facts": {
+        "amount_1": 104,
+        "amount_2": 105
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-9c2e3c298149"
+        }
+      }
+    },
+    {
+      "id": "r-22df1e9987a3",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 101,
+      "facts": {
+        "amount_1": 104,
+        "amount_2": 100
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-22df1e9987a3"
+        }
+      }
+    },
+    {
+      "id": "r-b21209565856",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 101,
+      "facts": {
+        "amount_1": 100,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-b21209565856"
+        }
+      }
+    },
+    {
+      "id": "r-9fd5f053ff54",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 108,
+      "facts": {
+        "amount_1": 112,
+        "amount_2": 113
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-9fd5f053ff54"
+        }
+      }
+    },
+    {
+      "id": "r-808a47ac8bfd",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 108,
+      "facts": {
+        "amount_1": 107,
+        "amount_2": 113
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-808a47ac8bfd"
+        }
+      }
+    },
+    {
+      "id": "r-91a088709a4e",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 108,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 113
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-91a088709a4e"
+        }
+      }
+    },
+    {
+      "id": "r-0135ff717d2a",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 115,
+      "facts": {
+        "amount_1": 120,
+        "amount_2": 121
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-0135ff717d2a"
+        }
+      }
+    },
+    {
+      "id": "r-def90e609b51",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 115,
+      "facts": {
+        "amount_1": 120,
+        "amount_2": 114
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-def90e609b51"
+        }
+      }
+    },
+    {
+      "id": "r-dc041bcd6789",
+      "family": "threshold",
+      "split": "train",
+      "minimum": 115,
+      "facts": {
+        "amount_1": 114,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-dc041bcd6789"
+        }
+      }
+    },
+    {
+      "id": "r-06211509b30a",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-06211509b30a"
+        }
+      }
+    },
+    {
+      "id": "r-33a9068c0961",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 179,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-33a9068c0961"
+        }
+      }
+    },
+    {
+      "id": "r-dc0a8ece2c37",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-dc0a8ece2c37"
+        }
+      }
+    },
+    {
+      "id": "r-ecbb92d4dbd0",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ecbb92d4dbd0"
+        }
+      }
+    },
+    {
+      "id": "r-17629f1509f3",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 4,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-17629f1509f3"
+        }
+      }
+    },
+    {
+      "id": "r-49b898285de1",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-49b898285de1"
+        }
+      }
+    },
+    {
+      "id": "r-7391af26cf78",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 540,
+      "facts": {
+        "duration_1": 3,
+        "duration_2": 4
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-7391af26cf78"
+        }
+      }
+    },
+    {
+      "id": "r-7ef4c262d8f6",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 419,
+      "facts": {
+        "duration_1": 3,
+        "duration_2": 4
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-7ef4c262d8f6"
+        }
+      }
+    },
+    {
+      "id": "r-80b26387770c",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 540,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 4
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-80b26387770c"
+        }
+      }
+    },
+    {
+      "id": "r-83c1e5028398",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 11,
+      "facts": {
+        "duration_1": 4,
+        "duration_2": 5
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-83c1e5028398"
+        }
+      }
+    },
+    {
+      "id": "r-0c73a26d5257",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 8,
+      "facts": {
+        "duration_1": 4,
+        "duration_2": 5
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-0c73a26d5257"
+        }
+      }
+    },
+    {
+      "id": "r-4ba637e0dcd4",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 11,
+      "facts": {
+        "duration_1": 4,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-4ba637e0dcd4"
+        }
+      }
+    },
+    {
+      "id": "r-a8664523e090",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 780,
+      "facts": {
+        "duration_1": 5,
+        "duration_2": 6
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-a8664523e090"
+        }
+      }
+    },
+    {
+      "id": "r-cafde323c685",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 659,
+      "facts": {
+        "duration_1": 5,
+        "duration_2": 6
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-cafde323c685"
+        }
+      }
+    },
+    {
+      "id": "r-32e61bf5b7b8",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 780,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 6
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-32e61bf5b7b8"
+        }
+      }
+    },
+    {
+      "id": "r-8c50faf67f5d",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 15,
+      "facts": {
+        "duration_1": 6,
+        "duration_2": 7
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-8c50faf67f5d"
+        }
+      }
+    },
+    {
+      "id": "r-0c12dd552c29",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 12,
+      "facts": {
+        "duration_1": 6,
+        "duration_2": 7
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-0c12dd552c29"
+        }
+      }
+    },
+    {
+      "id": "r-16587789bb08",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 15,
+      "facts": {
+        "duration_1": 6,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-16587789bb08"
+        }
+      }
+    },
+    {
+      "id": "r-f9ac70862a2b",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1020,
+      "facts": {
+        "duration_1": 7,
+        "duration_2": 8
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-f9ac70862a2b"
+        }
+      }
+    },
+    {
+      "id": "r-63e24128766b",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 899,
+      "facts": {
+        "duration_1": 7,
+        "duration_2": 8
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-63e24128766b"
+        }
+      }
+    },
+    {
+      "id": "r-ddea95ce8992",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1020,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 8
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-ddea95ce8992"
+        }
+      }
+    },
+    {
+      "id": "r-330f4f593ede",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 19,
+      "facts": {
+        "duration_1": 8,
+        "duration_2": 9
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-330f4f593ede"
+        }
+      }
+    },
+    {
+      "id": "r-cd82837e983a",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 16,
+      "facts": {
+        "duration_1": 8,
+        "duration_2": 9
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-cd82837e983a"
+        }
+      }
+    },
+    {
+      "id": "r-fcb0d1175422",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 19,
+      "facts": {
+        "duration_1": 8,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-fcb0d1175422"
+        }
+      }
+    },
+    {
+      "id": "r-4e7595b95724",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1260,
+      "facts": {
+        "duration_1": 9,
+        "duration_2": 10
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-4e7595b95724"
+        }
+      }
+    },
+    {
+      "id": "r-8fe95d2e4df5",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1139,
+      "facts": {
+        "duration_1": 9,
+        "duration_2": 10
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-8fe95d2e4df5"
+        }
+      }
+    },
+    {
+      "id": "r-3642ac510a3f",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1260,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 10
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-3642ac510a3f"
+        }
+      }
+    },
+    {
+      "id": "r-f116e1c5ae00",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 23,
+      "facts": {
+        "duration_1": 10,
+        "duration_2": 11
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-f116e1c5ae00"
+        }
+      }
+    },
+    {
+      "id": "r-9499f916b435",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 20,
+      "facts": {
+        "duration_1": 10,
+        "duration_2": 11
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-9499f916b435"
+        }
+      }
+    },
+    {
+      "id": "r-9aa8572ba95d",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 23,
+      "facts": {
+        "duration_1": 10,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-9aa8572ba95d"
+        }
+      }
+    },
+    {
+      "id": "r-ebcaed3d4fc1",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1500,
+      "facts": {
+        "duration_1": 11,
+        "duration_2": 12
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ebcaed3d4fc1"
+        }
+      }
+    },
+    {
+      "id": "r-3d3ab82734b1",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1379,
+      "facts": {
+        "duration_1": 11,
+        "duration_2": 12
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-3d3ab82734b1"
+        }
+      }
+    },
+    {
+      "id": "r-75fea06152fd",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1500,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 12
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-75fea06152fd"
+        }
+      }
+    },
+    {
+      "id": "r-b697f98d5f14",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 27,
+      "facts": {
+        "duration_1": 12,
+        "duration_2": 13
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-b697f98d5f14"
+        }
+      }
+    },
+    {
+      "id": "r-8e297853be20",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 24,
+      "facts": {
+        "duration_1": 12,
+        "duration_2": 13
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-8e297853be20"
+        }
+      }
+    },
+    {
+      "id": "r-b21459a7b714",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 27,
+      "facts": {
+        "duration_1": 12,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-b21459a7b714"
+        }
+      }
+    },
+    {
+      "id": "r-76c582258725",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1740,
+      "facts": {
+        "duration_1": 13,
+        "duration_2": 14
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-76c582258725"
+        }
+      }
+    },
+    {
+      "id": "r-715cb7d9e090",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1619,
+      "facts": {
+        "duration_1": 13,
+        "duration_2": 14
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-715cb7d9e090"
+        }
+      }
+    },
+    {
+      "id": "r-1343da85a07b",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1740,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 14
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-1343da85a07b"
+        }
+      }
+    },
+    {
+      "id": "r-9645bf9a35ab",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 31,
+      "facts": {
+        "duration_1": 14,
+        "duration_2": 15
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-9645bf9a35ab"
+        }
+      }
+    },
+    {
+      "id": "r-4c50e1d5628a",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 28,
+      "facts": {
+        "duration_1": 14,
+        "duration_2": 15
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-4c50e1d5628a"
+        }
+      }
+    },
+    {
+      "id": "r-2aa1a752f86c",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 31,
+      "facts": {
+        "duration_1": 14,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-2aa1a752f86c"
+        }
+      }
+    },
+    {
+      "id": "r-b0fadbd79150",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1980,
+      "facts": {
+        "duration_1": 15,
+        "duration_2": 16
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-b0fadbd79150"
+        }
+      }
+    },
+    {
+      "id": "r-8b09eee54857",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1859,
+      "facts": {
+        "duration_1": 15,
+        "duration_2": 16
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-8b09eee54857"
+        }
+      }
+    },
+    {
+      "id": "r-3fc6361842d5",
+      "family": "deadline",
+      "split": "train",
+      "unit": "minutes",
+      "limit_seconds": 1980,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 16
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-3fc6361842d5"
+        }
+      }
+    },
+    {
+      "id": "r-bb38213b5f26",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 35,
+      "facts": {
+        "duration_1": 16,
+        "duration_2": 17
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-bb38213b5f26"
+        }
+      }
+    },
+    {
+      "id": "r-c2b082cb46c2",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 32,
+      "facts": {
+        "duration_1": 16,
+        "duration_2": 17
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-c2b082cb46c2"
+        }
+      }
+    },
+    {
+      "id": "r-98046ace95ba",
+      "family": "deadline",
+      "split": "train",
+      "unit": "seconds",
+      "limit_seconds": 35,
+      "facts": {
+        "duration_1": 16,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-98046ace95ba"
+        }
+      }
+    }
+  ],
+  "dev": [
+    {
+      "id": "r-9c8532a8cbdc",
+      "family": "all_checks",
+      "split": "dev",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-9c8532a8cbdc"
+        }
+      }
+    },
+    {
+      "id": "r-36e0469d3dcb",
+      "family": "all_checks",
+      "split": "dev",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-36e0469d3dcb"
+        }
+      }
+    },
+    {
+      "id": "r-feb90a7ad922",
+      "family": "all_checks",
+      "split": "dev",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-feb90a7ad922"
+        }
+      }
+    },
+    {
+      "id": "r-ac757076cfb2",
+      "family": "all_checks",
+      "split": "dev",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ac757076cfb2"
+        }
+      }
+    },
+    {
+      "id": "r-714a4f76acb9",
+      "family": "all_checks",
+      "split": "dev",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-714a4f76acb9"
+        }
+      }
+    },
+    {
+      "id": "r-24c1bcaeded5",
+      "family": "all_checks",
+      "split": "dev",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-24c1bcaeded5"
+        }
+      }
+    },
+    {
+      "id": "r-00e71981cafd",
+      "family": "any_blocker",
+      "split": "dev",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-00e71981cafd"
+        }
+      }
+    },
+    {
+      "id": "r-0f3349919c4c",
+      "family": "any_blocker",
+      "split": "dev",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-0f3349919c4c"
+        }
+      }
+    },
+    {
+      "id": "r-a623a83b551c",
+      "family": "any_blocker",
+      "split": "dev",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-a623a83b551c"
+        }
+      }
+    },
+    {
+      "id": "r-650956ffce59",
+      "family": "any_blocker",
+      "split": "dev",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-650956ffce59"
+        }
+      }
+    },
+    {
+      "id": "r-dc319292f41a",
+      "family": "any_blocker",
+      "split": "dev",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-dc319292f41a"
+        }
+      }
+    },
+    {
+      "id": "r-26c6f7165900",
+      "family": "any_blocker",
+      "split": "dev",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-26c6f7165900"
+        }
+      }
+    },
+    {
+      "id": "r-92afb087e23c",
+      "family": "threshold",
+      "split": "dev",
+      "minimum": 310,
+      "facts": {
+        "amount_1": 312,
+        "amount_2": 313
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-92afb087e23c"
+        }
+      }
+    },
+    {
+      "id": "r-ce2e5e8f6eda",
+      "family": "threshold",
+      "split": "dev",
+      "minimum": 310,
+      "facts": {
+        "amount_1": 309,
+        "amount_2": 313
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-ce2e5e8f6eda"
+        }
+      }
+    },
+    {
+      "id": "r-352a5080dc08",
+      "family": "threshold",
+      "split": "dev",
+      "minimum": 310,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 313
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-352a5080dc08"
+        }
+      }
+    },
+    {
+      "id": "r-0fef4739a39e",
+      "family": "threshold",
+      "split": "dev",
+      "minimum": 317,
+      "facts": {
+        "amount_1": 320,
+        "amount_2": 321
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-0fef4739a39e"
+        }
+      }
+    },
+    {
+      "id": "r-162404f7f869",
+      "family": "threshold",
+      "split": "dev",
+      "minimum": 317,
+      "facts": {
+        "amount_1": 320,
+        "amount_2": 316
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-162404f7f869"
+        }
+      }
+    },
+    {
+      "id": "r-96b0b5c53206",
+      "family": "threshold",
+      "split": "dev",
+      "minimum": 317,
+      "facts": {
+        "amount_1": 316,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-96b0b5c53206"
+        }
+      }
+    },
+    {
+      "id": "r-937de12bf6e0",
+      "family": "deadline",
+      "split": "dev",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-937de12bf6e0"
+        }
+      }
+    },
+    {
+      "id": "r-672657fdb016",
+      "family": "deadline",
+      "split": "dev",
+      "unit": "minutes",
+      "limit_seconds": 179,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-672657fdb016"
+        }
+      }
+    },
+    {
+      "id": "r-ce6152e8f22d",
+      "family": "deadline",
+      "split": "dev",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-ce6152e8f22d"
+        }
+      }
+    },
+    {
+      "id": "r-ce244f856507",
+      "family": "deadline",
+      "split": "dev",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ce244f856507"
+        }
+      }
+    },
+    {
+      "id": "r-b22f7362e477",
+      "family": "deadline",
+      "split": "dev",
+      "unit": "seconds",
+      "limit_seconds": 4,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-b22f7362e477"
+        }
+      }
+    },
+    {
+      "id": "r-10d9adae3697",
+      "family": "deadline",
+      "split": "dev",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-10d9adae3697"
+        }
+      }
+    }
+  ],
+  "id": [
+    {
+      "id": "r-042e84f3e185",
+      "family": "all_checks",
+      "split": "id",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-042e84f3e185"
+        }
+      }
+    },
+    {
+      "id": "r-75d54a5144c3",
+      "family": "all_checks",
+      "split": "id",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-75d54a5144c3"
+        }
+      }
+    },
+    {
+      "id": "r-cd62b5574c32",
+      "family": "all_checks",
+      "split": "id",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-cd62b5574c32"
+        }
+      }
+    },
+    {
+      "id": "r-63aef47d14de",
+      "family": "all_checks",
+      "split": "id",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-63aef47d14de"
+        }
+      }
+    },
+    {
+      "id": "r-ff82ffee5724",
+      "family": "all_checks",
+      "split": "id",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-ff82ffee5724"
+        }
+      }
+    },
+    {
+      "id": "r-cb376f957dcb",
+      "family": "all_checks",
+      "split": "id",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-cb376f957dcb"
+        }
+      }
+    },
+    {
+      "id": "r-5ca36cb90a28",
+      "family": "any_blocker",
+      "split": "id",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-5ca36cb90a28"
+        }
+      }
+    },
+    {
+      "id": "r-f7b0cc43c666",
+      "family": "any_blocker",
+      "split": "id",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-f7b0cc43c666"
+        }
+      }
+    },
+    {
+      "id": "r-386e4aa1fea1",
+      "family": "any_blocker",
+      "split": "id",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-386e4aa1fea1"
+        }
+      }
+    },
+    {
+      "id": "r-ccb69f62b9f2",
+      "family": "any_blocker",
+      "split": "id",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-ccb69f62b9f2"
+        }
+      }
+    },
+    {
+      "id": "r-0584fc23db3d",
+      "family": "any_blocker",
+      "split": "id",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-0584fc23db3d"
+        }
+      }
+    },
+    {
+      "id": "r-990e57bd93c2",
+      "family": "any_blocker",
+      "split": "id",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-990e57bd93c2"
+        }
+      }
+    },
+    {
+      "id": "r-d91f8215d273",
+      "family": "threshold",
+      "split": "id",
+      "minimum": 610,
+      "facts": {
+        "amount_1": 612,
+        "amount_2": 613
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-d91f8215d273"
+        }
+      }
+    },
+    {
+      "id": "r-8ee4564752e4",
+      "family": "threshold",
+      "split": "id",
+      "minimum": 610,
+      "facts": {
+        "amount_1": 609,
+        "amount_2": 613
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-8ee4564752e4"
+        }
+      }
+    },
+    {
+      "id": "r-9294aa210552",
+      "family": "threshold",
+      "split": "id",
+      "minimum": 610,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 613
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-9294aa210552"
+        }
+      }
+    },
+    {
+      "id": "r-7af7fc657adb",
+      "family": "threshold",
+      "split": "id",
+      "minimum": 617,
+      "facts": {
+        "amount_1": 620,
+        "amount_2": 621
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-7af7fc657adb"
+        }
+      }
+    },
+    {
+      "id": "r-8733e965b359",
+      "family": "threshold",
+      "split": "id",
+      "minimum": 617,
+      "facts": {
+        "amount_1": 620,
+        "amount_2": 616
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-8733e965b359"
+        }
+      }
+    },
+    {
+      "id": "r-4ec66d4f7302",
+      "family": "threshold",
+      "split": "id",
+      "minimum": 617,
+      "facts": {
+        "amount_1": 616,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-4ec66d4f7302"
+        }
+      }
+    },
+    {
+      "id": "r-c375b5f6f384",
+      "family": "deadline",
+      "split": "id",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-c375b5f6f384"
+        }
+      }
+    },
+    {
+      "id": "r-621d09b2f93b",
+      "family": "deadline",
+      "split": "id",
+      "unit": "minutes",
+      "limit_seconds": 179,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-621d09b2f93b"
+        }
+      }
+    },
+    {
+      "id": "r-d553eb5b2420",
+      "family": "deadline",
+      "split": "id",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-d553eb5b2420"
+        }
+      }
+    },
+    {
+      "id": "r-eea31dd17c1d",
+      "family": "deadline",
+      "split": "id",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-eea31dd17c1d"
+        }
+      }
+    },
+    {
+      "id": "r-3b9c25073fa6",
+      "family": "deadline",
+      "split": "id",
+      "unit": "seconds",
+      "limit_seconds": 4,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-3b9c25073fa6"
+        }
+      }
+    },
+    {
+      "id": "r-70bc6b1bdf2d",
+      "family": "deadline",
+      "split": "id",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-70bc6b1bdf2d"
+        }
+      }
+    }
+  ],
+  "composition": [
+    {
+      "id": "r-d1602d67f1d6",
+      "family": "all_checks",
+      "split": "composition",
+      "facts": {
+        "check_1": true,
+        "check_2": true,
+        "check_3": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-d1602d67f1d6"
+        }
+      }
+    },
+    {
+      "id": "r-f980674721fe",
+      "family": "all_checks",
+      "split": "composition",
+      "facts": {
+        "check_1": false,
+        "check_2": true,
+        "check_3": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-f980674721fe"
+        }
+      }
+    },
+    {
+      "id": "r-4aba00959f84",
+      "family": "all_checks",
+      "split": "composition",
+      "facts": {
+        "check_1": null,
+        "check_2": true,
+        "check_3": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-4aba00959f84"
+        }
+      }
+    },
+    {
+      "id": "r-c57286f99975",
+      "family": "all_checks",
+      "split": "composition",
+      "facts": {
+        "check_1": true,
+        "check_2": true,
+        "check_3": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-c57286f99975"
+        }
+      }
+    },
+    {
+      "id": "r-bb959296abd7",
+      "family": "all_checks",
+      "split": "composition",
+      "facts": {
+        "check_1": true,
+        "check_2": false,
+        "check_3": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-bb959296abd7"
+        }
+      }
+    },
+    {
+      "id": "r-9a68db1dd2fd",
+      "family": "all_checks",
+      "split": "composition",
+      "facts": {
+        "check_1": true,
+        "check_2": null,
+        "check_3": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-9a68db1dd2fd"
+        }
+      }
+    },
+    {
+      "id": "r-11c2f32ae031",
+      "family": "any_blocker",
+      "split": "composition",
+      "facts": {
+        "check_1": false,
+        "check_2": false,
+        "check_3": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-11c2f32ae031"
+        }
+      }
+    },
+    {
+      "id": "r-cdbc75252125",
+      "family": "any_blocker",
+      "split": "composition",
+      "facts": {
+        "check_1": true,
+        "check_2": false,
+        "check_3": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-cdbc75252125"
+        }
+      }
+    },
+    {
+      "id": "r-532e8f0efc32",
+      "family": "any_blocker",
+      "split": "composition",
+      "facts": {
+        "check_1": null,
+        "check_2": false,
+        "check_3": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-532e8f0efc32"
+        }
+      }
+    },
+    {
+      "id": "r-a191d33c0f97",
+      "family": "any_blocker",
+      "split": "composition",
+      "facts": {
+        "check_1": false,
+        "check_2": false,
+        "check_3": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-a191d33c0f97"
+        }
+      }
+    },
+    {
+      "id": "r-c98880edb048",
+      "family": "any_blocker",
+      "split": "composition",
+      "facts": {
+        "check_1": false,
+        "check_2": true,
+        "check_3": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-c98880edb048"
+        }
+      }
+    },
+    {
+      "id": "r-82bfe6da3ee2",
+      "family": "any_blocker",
+      "split": "composition",
+      "facts": {
+        "check_1": false,
+        "check_2": null,
+        "check_3": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-82bfe6da3ee2"
+        }
+      }
+    },
+    {
+      "id": "r-f7232ac6827a",
+      "family": "threshold",
+      "split": "composition",
+      "minimum": 910,
+      "facts": {
+        "amount_1": 912,
+        "amount_2": 913,
+        "amount_3": 914
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-f7232ac6827a"
+        }
+      }
+    },
+    {
+      "id": "r-e3984790c27e",
+      "family": "threshold",
+      "split": "composition",
+      "minimum": 910,
+      "facts": {
+        "amount_1": 909,
+        "amount_2": 913,
+        "amount_3": 914
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-e3984790c27e"
+        }
+      }
+    },
+    {
+      "id": "r-fbe2a3f1c578",
+      "family": "threshold",
+      "split": "composition",
+      "minimum": 910,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 913,
+        "amount_3": 914
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-fbe2a3f1c578"
+        }
+      }
+    },
+    {
+      "id": "r-29bdd7dffa11",
+      "family": "threshold",
+      "split": "composition",
+      "minimum": 917,
+      "facts": {
+        "amount_1": 920,
+        "amount_2": 921,
+        "amount_3": 922
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-29bdd7dffa11"
+        }
+      }
+    },
+    {
+      "id": "r-2ea2df229358",
+      "family": "threshold",
+      "split": "composition",
+      "minimum": 917,
+      "facts": {
+        "amount_1": 920,
+        "amount_2": 916,
+        "amount_3": 922
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-2ea2df229358"
+        }
+      }
+    },
+    {
+      "id": "r-2172183b7a07",
+      "family": "threshold",
+      "split": "composition",
+      "minimum": 917,
+      "facts": {
+        "amount_1": 920,
+        "amount_2": null,
+        "amount_3": 916
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-2172183b7a07"
+        }
+      }
+    },
+    {
+      "id": "r-4017c24b61ca",
+      "family": "deadline",
+      "split": "composition",
+      "unit": "minutes",
+      "limit_seconds": 480,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2,
+        "duration_3": 3
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-4017c24b61ca"
+        }
+      }
+    },
+    {
+      "id": "r-b42295f95fbd",
+      "family": "deadline",
+      "split": "composition",
+      "unit": "minutes",
+      "limit_seconds": 359,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2,
+        "duration_3": 3
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-b42295f95fbd"
+        }
+      }
+    },
+    {
+      "id": "r-67831deb6814",
+      "family": "deadline",
+      "split": "composition",
+      "unit": "minutes",
+      "limit_seconds": 480,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 2,
+        "duration_3": 3
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-67831deb6814"
+        }
+      }
+    },
+    {
+      "id": "r-c87615a465a0",
+      "family": "deadline",
+      "split": "composition",
+      "unit": "seconds",
+      "limit_seconds": 11,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3,
+        "duration_3": 4
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-c87615a465a0"
+        }
+      }
+    },
+    {
+      "id": "r-9a6ee49d269e",
+      "family": "deadline",
+      "split": "composition",
+      "unit": "seconds",
+      "limit_seconds": 8,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3,
+        "duration_3": 4
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-9a6ee49d269e"
+        }
+      }
+    },
+    {
+      "id": "r-4be73a0a24c0",
+      "family": "deadline",
+      "split": "composition",
+      "unit": "seconds",
+      "limit_seconds": 11,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": null,
+        "duration_3": 4
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-4be73a0a24c0"
+        }
+      }
+    }
+  ],
+  "paraphrase": [
+    {
+      "id": "r-9ee4c9d1f037",
+      "family": "all_checks",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-9ee4c9d1f037"
+        }
+      }
+    },
+    {
+      "id": "r-3039b68731cf",
+      "family": "all_checks",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-3039b68731cf"
+        }
+      }
+    },
+    {
+      "id": "r-3d3cc8dbfcf8",
+      "family": "all_checks",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-3d3cc8dbfcf8"
+        }
+      }
+    },
+    {
+      "id": "r-d6a667b98533",
+      "family": "all_checks",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-d6a667b98533"
+        }
+      }
+    },
+    {
+      "id": "r-76b442de11e9",
+      "family": "all_checks",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-76b442de11e9"
+        }
+      }
+    },
+    {
+      "id": "r-8c867a41749b",
+      "family": "all_checks",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-8c867a41749b"
+        }
+      }
+    },
+    {
+      "id": "r-b4bcfda856af",
+      "family": "any_blocker",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-b4bcfda856af"
+        }
+      }
+    },
+    {
+      "id": "r-190051bdd99e",
+      "family": "any_blocker",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-190051bdd99e"
+        }
+      }
+    },
+    {
+      "id": "r-dfe9a3cd4a08",
+      "family": "any_blocker",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-dfe9a3cd4a08"
+        }
+      }
+    },
+    {
+      "id": "r-443531326391",
+      "family": "any_blocker",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-443531326391"
+        }
+      }
+    },
+    {
+      "id": "r-e9b871f49587",
+      "family": "any_blocker",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-e9b871f49587"
+        }
+      }
+    },
+    {
+      "id": "r-d7cb3614bb05",
+      "family": "any_blocker",
+      "split": "paraphrase",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-d7cb3614bb05"
+        }
+      }
+    },
+    {
+      "id": "r-3d5ed374a6ef",
+      "family": "threshold",
+      "split": "paraphrase",
+      "minimum": 1210,
+      "facts": {
+        "amount_1": 1212,
+        "amount_2": 1213
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-3d5ed374a6ef"
+        }
+      }
+    },
+    {
+      "id": "r-ffca65d67b4d",
+      "family": "threshold",
+      "split": "paraphrase",
+      "minimum": 1210,
+      "facts": {
+        "amount_1": 1209,
+        "amount_2": 1213
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-ffca65d67b4d"
+        }
+      }
+    },
+    {
+      "id": "r-21b7cd8cd14f",
+      "family": "threshold",
+      "split": "paraphrase",
+      "minimum": 1210,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 1213
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-21b7cd8cd14f"
+        }
+      }
+    },
+    {
+      "id": "r-54086173d4ea",
+      "family": "threshold",
+      "split": "paraphrase",
+      "minimum": 1217,
+      "facts": {
+        "amount_1": 1220,
+        "amount_2": 1221
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-54086173d4ea"
+        }
+      }
+    },
+    {
+      "id": "r-cb22a8f0f44a",
+      "family": "threshold",
+      "split": "paraphrase",
+      "minimum": 1217,
+      "facts": {
+        "amount_1": 1220,
+        "amount_2": 1216
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-cb22a8f0f44a"
+        }
+      }
+    },
+    {
+      "id": "r-3d1d68f3f124",
+      "family": "threshold",
+      "split": "paraphrase",
+      "minimum": 1217,
+      "facts": {
+        "amount_1": 1216,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-3d1d68f3f124"
+        }
+      }
+    },
+    {
+      "id": "r-5d7b653d5af7",
+      "family": "deadline",
+      "split": "paraphrase",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-5d7b653d5af7"
+        }
+      }
+    },
+    {
+      "id": "r-b438daee6628",
+      "family": "deadline",
+      "split": "paraphrase",
+      "unit": "minutes",
+      "limit_seconds": 179,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-b438daee6628"
+        }
+      }
+    },
+    {
+      "id": "r-4518d0a39717",
+      "family": "deadline",
+      "split": "paraphrase",
+      "unit": "minutes",
+      "limit_seconds": 300,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-4518d0a39717"
+        }
+      }
+    },
+    {
+      "id": "r-902951e6c84d",
+      "family": "deadline",
+      "split": "paraphrase",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-902951e6c84d"
+        }
+      }
+    },
+    {
+      "id": "r-fe7b3a56ddb2",
+      "family": "deadline",
+      "split": "paraphrase",
+      "unit": "seconds",
+      "limit_seconds": 4,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-fe7b3a56ddb2"
+        }
+      }
+    },
+    {
+      "id": "r-e83c7ce8d2b4",
+      "family": "deadline",
+      "split": "paraphrase",
+      "unit": "seconds",
+      "limit_seconds": 7,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-e83c7ce8d2b4"
+        }
+      }
+    }
+  ],
+  "boundary": [
+    {
+      "id": "r-550a767e0d69",
+      "family": "all_checks",
+      "split": "boundary",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-550a767e0d69"
+        }
+      }
+    },
+    {
+      "id": "r-7f139061fcd2",
+      "family": "all_checks",
+      "split": "boundary",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-7f139061fcd2"
+        }
+      }
+    },
+    {
+      "id": "r-99bf6dce5fff",
+      "family": "all_checks",
+      "split": "boundary",
+      "facts": {
+        "check_1": null,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-99bf6dce5fff"
+        }
+      }
+    },
+    {
+      "id": "r-95d9c5a0d1d0",
+      "family": "all_checks",
+      "split": "boundary",
+      "facts": {
+        "check_1": true,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-95d9c5a0d1d0"
+        }
+      }
+    },
+    {
+      "id": "r-af8818a1b72f",
+      "family": "all_checks",
+      "split": "boundary",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-af8818a1b72f"
+        }
+      }
+    },
+    {
+      "id": "r-713ce6895c36",
+      "family": "all_checks",
+      "split": "boundary",
+      "facts": {
+        "check_1": false,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-713ce6895c36"
+        }
+      }
+    },
+    {
+      "id": "r-3114a99c67f4",
+      "family": "any_blocker",
+      "split": "boundary",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-3114a99c67f4"
+        }
+      }
+    },
+    {
+      "id": "r-deef768f2e9d",
+      "family": "any_blocker",
+      "split": "boundary",
+      "facts": {
+        "check_1": true,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-deef768f2e9d"
+        }
+      }
+    },
+    {
+      "id": "r-5ac609e0841a",
+      "family": "any_blocker",
+      "split": "boundary",
+      "facts": {
+        "check_1": null,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-5ac609e0841a"
+        }
+      }
+    },
+    {
+      "id": "r-95182d7bf3b8",
+      "family": "any_blocker",
+      "split": "boundary",
+      "facts": {
+        "check_1": false,
+        "check_2": false
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-95182d7bf3b8"
+        }
+      }
+    },
+    {
+      "id": "r-ff200814f46b",
+      "family": "any_blocker",
+      "split": "boundary",
+      "facts": {
+        "check_1": false,
+        "check_2": true
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-ff200814f46b"
+        }
+      }
+    },
+    {
+      "id": "r-c77773914392",
+      "family": "any_blocker",
+      "split": "boundary",
+      "facts": {
+        "check_1": true,
+        "check_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-c77773914392"
+        }
+      }
+    },
+    {
+      "id": "r-86d73db4d208",
+      "family": "threshold",
+      "split": "boundary",
+      "minimum": 1510,
+      "facts": {
+        "amount_1": 1510,
+        "amount_2": 1511
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-86d73db4d208"
+        }
+      }
+    },
+    {
+      "id": "r-813725ec181a",
+      "family": "threshold",
+      "split": "boundary",
+      "minimum": 1510,
+      "facts": {
+        "amount_1": 1509,
+        "amount_2": 1511
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-813725ec181a"
+        }
+      }
+    },
+    {
+      "id": "r-0807c438d130",
+      "family": "threshold",
+      "split": "boundary",
+      "minimum": 1510,
+      "facts": {
+        "amount_1": null,
+        "amount_2": 1511
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-0807c438d130"
+        }
+      }
+    },
+    {
+      "id": "r-bfe0fcd44073",
+      "family": "threshold",
+      "split": "boundary",
+      "minimum": 1517,
+      "facts": {
+        "amount_1": 1517,
+        "amount_2": 1518
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-bfe0fcd44073"
+        }
+      }
+    },
+    {
+      "id": "r-4b9056c32790",
+      "family": "threshold",
+      "split": "boundary",
+      "minimum": 1517,
+      "facts": {
+        "amount_1": 1517,
+        "amount_2": 1516
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-4b9056c32790"
+        }
+      }
+    },
+    {
+      "id": "r-dae163fd3522",
+      "family": "threshold",
+      "split": "boundary",
+      "minimum": 1517,
+      "facts": {
+        "amount_1": 1516,
+        "amount_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-dae163fd3522"
+        }
+      }
+    },
+    {
+      "id": "r-39eb64774576",
+      "family": "deadline",
+      "split": "boundary",
+      "unit": "minutes",
+      "limit_seconds": 180,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-39eb64774576"
+        }
+      }
+    },
+    {
+      "id": "r-a465d177cbf5",
+      "family": "deadline",
+      "split": "boundary",
+      "unit": "minutes",
+      "limit_seconds": 179,
+      "facts": {
+        "duration_1": 1,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-a465d177cbf5"
+        }
+      }
+    },
+    {
+      "id": "r-c18519d1e8f0",
+      "family": "deadline",
+      "split": "boundary",
+      "unit": "minutes",
+      "limit_seconds": 180,
+      "facts": {
+        "duration_1": null,
+        "duration_2": 2
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-c18519d1e8f0"
+        }
+      }
+    },
+    {
+      "id": "r-d6fd469c0bfd",
+      "family": "deadline",
+      "split": "boundary",
+      "unit": "seconds",
+      "limit_seconds": 5,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "approve",
+        "arguments": {
+          "record_id": "r-d6fd469c0bfd"
+        }
+      }
+    },
+    {
+      "id": "r-920b5320ad12",
+      "family": "deadline",
+      "split": "boundary",
+      "unit": "seconds",
+      "limit_seconds": 4,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": 3
+      },
+      "answer": {
+        "tool": "reject",
+        "arguments": {
+          "record_id": "r-920b5320ad12"
+        }
+      }
+    },
+    {
+      "id": "r-99169adeff45",
+      "family": "deadline",
+      "split": "boundary",
+      "unit": "seconds",
+      "limit_seconds": 5,
+      "facts": {
+        "duration_1": 2,
+        "duration_2": null
+      },
+      "answer": {
+        "tool": "request_info",
+        "arguments": {
+          "record_id": "r-99169adeff45"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "training_examples": 192,
+  "optimizer_steps": 48,
+  "changed_adapter_tensors": 112,
+  "frozen_base_unchanged": true,
+  "dev_predictions": 120,
+  "test_predictions": 480,
+  "independent_labels_and_scores_match": true,
+  "training_mask_and_schedule_match": true
+}

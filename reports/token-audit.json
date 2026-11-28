@@ -1,0 +1,10 @@
+{
+  "training_records": 192,
+  "prediction_records": 600,
+  "supplemental_prediction_records": 120,
+  "catalog_paths_checked": 240,
+  "adapter_tensors_checked": 112,
+  "model_file_hashes_match": true,
+  "tokenization_and_decoding_match": true,
+  "scope": "record consistency; not independent attestation of generation"
+}

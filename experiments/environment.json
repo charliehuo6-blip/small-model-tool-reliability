@@ -1,0 +1,16 @@
+{
+  "python": "3.13.2",
+  "platform": "Windows",
+  "packages": {
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "safetensors": "0.8.0",
+    "accelerate": "1.16.0",
+    "tokenizers": "0.23.3",
+    "numpy": "2.5.5",
+    "huggingface-hub": "2.5.0"
+  },
+  "network_mode": "offline model loading; no hosted inference",
+  "compute": "local workstation only"
+}

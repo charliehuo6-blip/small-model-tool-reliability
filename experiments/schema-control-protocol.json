@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-11-28T17:22:37.625015+00:00",
+  "condition": "schema_prompt",
+  "model": "frozen base, no adapter",
+  "reason": "development output encoded arguments as a JSON string; add an explicit legal-output prompt control",
+  "observed_example": "first development all_checks task; no held-out prediction inspected before this addition",
+  "selection": "one fixed supplemental prompt; no test-based tuning",
+  "task_digest": "9deef628cddc524a858707856b95c997b7d3cfd98c5f8c0abbe00415673d2fb5",
+  "script_digest": "d1f81e8a1d9897406d9196984b7e3cbada4d6ecb736db81ad743a3b8b3485c74",
+  "system_prefix": "Select one tool according to the supplied policy. Return exactly one JSON object with keys \"tool\" and \"arguments\". Tool must be approve, reject, or request_info. arguments must contain only \"record_id\", copied exactly from the input. Return no explanation or Markdown. Before selecting: inspect every required value for null; any null requires request_info. Otherwise evaluate the complete policy, including all/any, inclusive boundaries, and conversion to seconds. Do not let one favorable condition stand in for all conditions. Perform these checks silently, then output only the JSON object. arguments must be a nested JSON object, never a quoted JSON string. The following are ALL legal outputs for this record; select the one justified by its policy. Do not select based on list position.\n",
+  "choices": "all three calls generated from public ID and schema, not labels",
+  "do_sample": false,
+  "max_new_tokens": 96
+}

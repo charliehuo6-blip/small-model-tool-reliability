@@ -1,0 +1,10 @@
+{
+  "python": "3.13.2",
+  "platform": "Windows",
+  "outside_repository": true,
+  "torch_installed": false,
+  "transformers_installed": false,
+  "generated_and_scored_tasks": 312,
+  "wheel_sha256": "fa5f0bf61f14dac7d9821a158167e866fb0a1e301acdacfe793f7632e3991747",
+  "scope": "CPU package installation and task/scoring smoke; not model inference"
+}

@@ -1,0 +1,10 @@
+{
+  "created_utc": "2026-11-28T17:23:12.948367+00:00",
+  "primary_prefix_bytes": 102657,
+  "primary_prefix_sha256": "c04048fd1a8428db281626abb7a5006f9ecf41e75b1e02bcaad1990155f43087",
+  "records": 48,
+  "split_counts": {
+    "dev": 48
+  },
+  "purpose": "development-only primary-record prefix captured just after supplemental control freeze; verifiable against final primary file"
+}

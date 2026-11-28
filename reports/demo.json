@@ -1,0 +1,29 @@
+{
+  "scope": "fresh-process adapter load and inference smoke check, not an additional benchmark task",
+  "condition": "lora_constrained",
+  "task": {
+    "id": "demo-record",
+    "family": "all_checks",
+    "split": "id",
+    "facts": {
+      "resolved": true,
+      "customer_confirmed": false
+    }
+  },
+  "reference": {
+    "tool": "reject",
+    "arguments": {
+      "record_id": "demo-record"
+    }
+  },
+  "text": "{\"arguments\":{\"record_id\":\"demo-record\"},\"tool\":\"approve\"}",
+  "grade": {
+    "schema_valid": true,
+    "strict_correct": false,
+    "diagnostic_valid": true,
+    "diagnostic_correct": false,
+    "selected_tool": "approve",
+    "diagnostic_tool": "approve"
+  },
+  "adapter_load_and_generation_completed": true
+}

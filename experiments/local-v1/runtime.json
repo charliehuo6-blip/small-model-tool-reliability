@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-28T17:16:08.720030+00:00",
+  "status": "completed",
+  "protocol_digest": "85bf47a79d77691cab6a9154817ad13e750339128327011dc56f8986dcd9a215",
+  "model_files_sha256": {
+    "config.json": "98d2ff8cc47488d08a2b0b3acf4eb99ef210779b42bd48605f6b8e36acdbf670",
+    "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+    "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+    "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+    "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+    "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+  },
+  "torch": "2.11.0+cu128",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "cuda": "12.8",
+  "device": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "predictions": 600,
+  "completed_utc": "2026-11-28T17:53:20.737018+00:00"
+}

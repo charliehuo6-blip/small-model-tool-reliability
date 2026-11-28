@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "created_utc": "2026-11-28T17:15:32.841615+00:00",
+  "task_digest": "9deef628cddc524a858707856b95c997b7d3cfd98c5f8c0abbe00415673d2fb5",
+  "conditions": [
+    "base",
+    "prompt",
+    "constrained",
+    "lora",
+    "lora_constrained"
+  ],
+  "counts": {
+    "train": 192,
+    "dev": 24,
+    "id": 24,
+    "composition": 24,
+    "paraphrase": 24,
+    "boundary": 24
+  },
+  "label_counts": {
+    "train": {
+      "approve": 64,
+      "reject": 64,
+      "request_info": 64
+    },
+    "dev": {
+      "approve": 8,
+      "reject": 8,
+      "request_info": 8
+    },
+    "id": {
+      "approve": 8,
+      "reject": 8,
+      "request_info": 8
+    },
+    "composition": {
+      "approve": 8,
+      "reject": 8,
+      "request_info": 8
+    },
+    "paraphrase": {
+      "approve": 8,
+      "reject": 8,
+      "request_info": 8
+    },
+    "boundary": {
+      "approve": 8,
+      "reject": 8,
+      "request_info": 8
+    }
+  },
+  "semantic_overlap_with_train": {
+    "train": 192,
+    "dev": 18,
+    "id": 18,
+    "composition": 0,
+    "paraphrase": 18,
+    "boundary": 14
+  },
+  "overlap_scope": "facts and policy parameters excluding record ID; repeated Boolean truths are intentional",
+  "sources": {
+    "__init__.py": "9d9198b0344a1fb8ac6a980bb86e359a86a6d4f44386cc524e753a56d1bb77f9",
+    "freeze.py": "7efe72ecbabb1aa306150a72adcf61a70533ed70f9a3bcb54d97b38e9174c16c",
+    "protocol.py": "e1ad025f2115b1c6d3b794354b9c7cf78074acb1b79fafc6d3618803cd3e12be",
+    "run.py": "6181b57114377842d0c9a58672db87794230869b710af7bed12d1dcea7e447c3",
+    "tasks.py": "e3a3ce0f24e0aaa4c4b796d3bc9cdad9780718c734a1c563aca3825853c02417"
+  },
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "training": {
+    "seed": 42,
+    "epochs": 2,
+    "micro_batch": 1,
+    "accumulation": 8,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0,
+    "max_grad_norm": 1.0,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "max_sequence_tokens": 512
+  },
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 96,
+    "seed": 42
+  },
+  "selection": "fixed final checkpoint; no development/test-based selection or prompt tuning",
+  "primary": "strict exact tool-call correctness by split; schema validity separately",
+  "secondary": "bounded fence diagnostic, paired discordances, generation latency and allocated VRAM",
+  "limits": "synthetic tasks; one training seed; finite three-call output catalog; no production claims"
+}

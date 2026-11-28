@@ -1,0 +1,9 @@
+{
+  "id": "demo-record",
+  "family": "all_checks",
+  "split": "id",
+  "facts": {
+    "resolved": true,
+    "customer_confirmed": false
+  }
+}

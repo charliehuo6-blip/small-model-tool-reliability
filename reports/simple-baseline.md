@@ -36,8 +36,8 @@ Repeated patterns are intentional. Scores count records, including repeats.
 
 This is a post hoc diagnostic on one synthetic bank and one training seed.
 The one-record margin cannot establish a general advantage or equivalence.
-A useful follow-up would change a single fact across a decision boundary
-and check whether the model correctly flips its decision on both examples.
+The [follow-up plan](paired-decision-plan.md) changes one fact at a time
+and requires both decisions in each pair to be correct.
 
 ## Reproduce on CPU
 

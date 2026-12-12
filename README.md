@@ -14,6 +14,10 @@ API, hosted model, cloud training or remote experiment runner is used.
 [Results and paired regressions](reports/results.md) · [Frozen protocol](research/protocol.md)
 · [Failure analysis](research/failure-analysis.md) · [Reproduction](research/reproduction.md)
 
+In a [post hoc comparison](reports/simple-baseline.md), a rule that requests
+missing information and otherwise approves scored **64/96**. LoRA scored **65/96**.
+It caught four rejections the rule missed and wrongly approved three incomplete records.
+
 ![Schema validity and correct operation](reports/test-results.png)
 
 On the 96 test tasks, LoRA reaches **65/96 strict correctness (67.7%)**, compared
@@ -59,6 +63,7 @@ export PYTHONPATH=src
 python -m unittest discover -s tests -v
 python scripts/audit.py
 python scripts/report.py --check
+python scripts/simple_baseline.py --check
 ```
 
 On PowerShell use `$env:PYTHONPATH = "src"` instead of `export`.
